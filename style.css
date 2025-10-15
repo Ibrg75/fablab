@@ -1,0 +1,47 @@
+body {
+    font-family: 'Arial';
+    background-image: url(fond.jpg);
+    color: rgb(199, 38, 51);
+    margin: 0;
+    padding: 20px;
+    postion: relative;
+    font-size:25px;
+}
+
+img{
+    position: absolute;
+    top:20px;
+    right:20px;
+    width:14%;
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 0 4px 12px black;
+
+}
+
+a{
+    color: black
+}
+
+h1{
+    color: black
+    border-bottom: 2px skyblue ;
+    padding-bottom : 5px;
+    margin-top : 30px;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+ul{
+    margin: 20px;
+    list-style-type: disc;
+    padding-left:20px;
+}
+
+li{
+    margin: 8px 0;
+}
+    

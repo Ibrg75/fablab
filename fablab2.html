@@ -1,0 +1,55 @@
+<!-- saved from url=(0018)file:///P:/CV.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <link rel="stylesheet" href="style.css">
+    </head><body>
+        <img src="fablab.png">
+        <div id="texte"></div>
+        <script>
+           
+           
+           const texte = "FABLAB"
+            const element = document.getElementById("texte")
+            let i=0
+
+            function ecrire() {
+                if (i<texte.length) {
+                    element.textContent += texte.charAt(i);
+                    i++;
+                    setTimeout(ecrire,160);
+                } else {
+                    clignoterCurseur();
+
+                }
+            }
+            
+            function clignoterCurseur(){
+                setInterval(() => {
+                    element.style.borderRight =
+                        element.style.borderRight==="4px solid transparent"
+                        ? "4px solid #00ffcc"
+                        : "4px solid transparent";
+                },400);
+            }
+
+            ecrire();
+        </script>
+        <p><stong></stong>makeurspace<stong/> </p>
+        <a href="https://fablab-atelier.fr/">FABLAB</a>
+        <h1>concept</h1>
+        <ul>
+            <li>creer</li>
+            <li>inventer</li>
+            <li>experimenter</li>
+            <li>partager</li>
+        </ul>
+        <h1>+ d'info</h1>
+        <ul>
+            <li>145 Grande Rue de La Resistance, 10110 - Bar-sur-Seine</li>
+            <li>Mercredi : 14:00 - 20:00 
+                Du Jeudi au Samedi : 09:00 -12:30 et 14:00 - 17:00</li>
+            <li>possede un club junior</li>
+    
+        <br>
+        <li><a href="ID.html">ID</a></li>
+    
+</ul></body></html>
